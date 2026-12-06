@@ -1,0 +1,23 @@
+replicaCount: 1
+
+image:
+  repository: node
+  tag: "22-alpine"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 3000
+
+env:
+  PAYMOS_ENV: "sandbox"
+  # Supply API credentials via an existing Kubernetes Secret
+  existingSecret: ""
+
+resources:
+  limits:
+    cpu: 250m
+    memory: 256Mi
+  requests:
+    cpu: 50m
+    memory: 128Mi

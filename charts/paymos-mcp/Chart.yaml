@@ -1,0 +1,38 @@
+apiVersion: v2
+name: paymos-mcp
+description: Official Paymos MCP server Helm chart for stablecoin payment automation (USDT, USDC, USD1, DAI, XAUT across 13 networks)
+type: application
+version: 1.0.0
+appVersion: "1.11.1"
+home: https://paymos.io
+icon: https://paymos.io/img/logo-organization-512.png
+keywords:
+  - paymos
+  - mcp
+  - stablecoin
+  - payments
+  - usdt
+  - usdc
+  - crypto-payments
+  - payment-gateway
+sources:
+  - https://github.com/Paymos-labs/mcp
+  - https://github.com/Paymos-labs/helm-charts
+maintainers:
+  - name: Paymos Labs
+    email: support@paymos.io
+    url: https://paymos.io
+annotations:
+  artifacthub.io/license: MIT
+  artifacthub.io/category: integration-delivery
+  artifacthub.io/links: |
+    - name: Website
+      url: https://paymos.io
+    - name: MCP Documentation
+      url: https://paymos.io/docs/mcp
+    - name: API Overview
+      url: https://paymos.io/docs/overview
+    - name: Server SDKs
+      url: https://paymos.io/docs/server-sdks
+    - name: Pricing
+      url: https://paymos.io/pricing
